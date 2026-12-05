@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-146-607bd9cd5cc2-44c37de4e771",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-109-5ff65687b88d-8cb8c4b00e52",
+            "points": "40",
+            "reason": "The downstream induction substantively uses the earlier DAG representation, well-formedness condition, local weighted-error assumptions, and node-error accounting to establish its global error bound. This is useful but replaceable modeling infrastructure: the downstream supplies the error-set cover, induction, and tightness proofs itself. Registering the open goal earns no separate credit. The imported conditional-security and gas facts are largely restated alongside the DAG theorem, rather than used to strengthen its soundness argument, so they do not justify a higher band."
+          }
+        ],
+        "reason": "Award one band (40 points) for demonstrated infrastructure reuse, not discovery. The evidence does not establish unusually consequential or difficult-to-replace reuse warranting additional bands. No separate awards are made for goal registration or duplicated conclusions, and no circular dependency is shown. The remaining 80 points return to the downstream contributor; the existing upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-146-607bd9cd5cc2-44c37de4e771.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47577580863",
-      "updatedAt": "2026-12-05T23:07:07.892Z",
+      "updatedAt": "2026-12-05T23:07:13.752Z",
       "commentId": 7446856877,
       "needsResume": true
     },
