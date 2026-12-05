@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-129-d7c885c8e921-f04d261c2b5e",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-109-5ff65687b88d-8cb8c4b00e52",
+            "points": "66",
+            "reason": "Substantive reuse is demonstrated: validW extracts the earlier proved ValidParams c13Params facts, including the nontrivial WOTS+C capacity bound, to certify the new witness with unchanged WOTS parameters. The floor and witness-security arguments also operate directly on the inherited exact fTerm/fExp predicate and signing/verifier cost model. Replacing this contribution would require reconstructing that mathematical framework and capacity certification, not merely replacing an import. This supports band2, but not band3: the downstream contribution supplies the new floor, witness-security analysis and residual-case exclusion. No discovery credit is assigned for known estimates or for registering the already numerically identified 443 target."
+          }
+        ],
+        "reason": "Award two bands, totaling 66 points from the existing 100-point reserve; the remaining 34 points return to the downstream contributor, with the upfront payout unchanged. The earlier artifact contains an independently proved baseline and materially reused capacity certification, so the evidence supports more than citation-only or artificially split goal registration. Attribution is chronological and noncircular, and the reused components receive one combined award rather than duplicate allocations. Unrelated aggregation results receive no credit."
+      },
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-129-d7c885c8e921-f04d261c2b5e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47541623808",
-      "updatedAt": "2026-12-05T20:00:19.498Z",
+      "updatedAt": "2026-12-05T20:00:25.385Z",
       "commentId": 7438939545,
       "needsResume": true
     },
