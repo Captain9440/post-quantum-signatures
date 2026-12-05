@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact optimal FORS+C split in the C13 family: 443 verifier hashes is the floor under C13's signing budget (GoalW2_1_ForsPlusCOptimalSplit)",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "400",
+      "awardBudget": "500",
+      "initialPaid": "400",
+      "impactReserve": "100",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-109-5ff65687b88d-8cb8c4b00e52"
       ],
       "report": "reports/pr-129-d7c885c8e921-f04d261c2b5e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47541623808",
-      "updatedAt": "2026-12-05T19:58:36.535Z",
+      "updatedAt": "2026-12-05T19:58:42.031Z",
       "commentId": 7438939545,
       "needsResume": true
     },
