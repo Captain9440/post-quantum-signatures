@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Close GoalW2_2_UnionRemoveDagSound: arbitrary union/remove DAG soundness, total error bound, tightness, and C13 EIP-8288 crossover",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-146-607bd9cd5cc2-44c37de4e771.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47577580863",
-      "updatedAt": "2026-12-05T22:57:01.910Z",
+      "updatedAt": "2026-12-05T22:57:08.589Z",
       "commentId": 7446856877,
       "needsResume": true
     },
