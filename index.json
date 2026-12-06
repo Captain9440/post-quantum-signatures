@@ -19,13 +19,13 @@
       "initialPaid": "480",
       "impactReserve": "120",
       "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-219-73be0c3111b8-4b859fd5e42b",
-        "status": "provisional",
+        "status": "settled",
         "budget": 120,
         "band_points": 40,
-        "paid_points": "0",
+        "paid_points": "120",
         "returned_points": "0",
         "allocations": [
           {
@@ -49,7 +49,7 @@
       ],
       "report": "reports/pr-219-73be0c3111b8-4b859fd5e42b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47687254790",
-      "updatedAt": "2026-12-06T19:23:55.043Z",
+      "updatedAt": "2026-12-06T19:24:01.021Z",
       "commentId": 7462772380,
       "needsResume": true
     },
