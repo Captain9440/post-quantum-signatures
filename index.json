@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Kernel-check the Octopus chooser for the 2,920- and 3,096-byte PORS+FP signatures: both lie in the exact study feasible set at radix 16",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-188-e3fff8d71526-324c24aa719f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47630222016",
-      "updatedAt": "2026-12-06T09:10:48.544Z",
+      "updatedAt": "2026-12-06T09:10:53.915Z",
       "commentId": 7454710002,
       "needsResume": true
     },
