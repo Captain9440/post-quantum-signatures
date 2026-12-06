@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-188-e3fff8d71526-324c24aa719f",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-134-ce9a6d1de2a9-45c3ef4c8966",
+            "points": "80",
+            "reason": "The downstream proof extracts both clipped hypergeometric-binomial risk inequalities from the earlier artifact and converts them through sec16 and sec20 into the security clauses of its two feasibility witnesses. These parameter-specific certificates supply substantive mathematical content; replacing them requires re-establishing the risk bounds, not merely substituting routine infrastructure. The downstream independently derives the chooser and exact counts, so this is a meaningful extension rather than demonstrated artificial splitting or circular attribution. No additional impact credit is assigned for the repeated parameter tuples or independently re-derived cost arithmetic. The demonstrated use supports band2, but not unusually strong band3 impact."
+          }
+        ],
+        "reason": "Allocate two bands, totaling 80 points, from the downstream result's existing 120-point reserve. Return the remaining 40 points to the downstream contributor, leaving the existing upfront payout unchanged. The award recognizes the reused risk certificates only, without duplicate credit for overlapping costs or recursive propagation."
+      },
       "dependencies": [
         "pr-134-ce9a6d1de2a9-45c3ef4c8966"
       ],
       "report": "reports/pr-188-e3fff8d71526-324c24aa719f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47630222016",
-      "updatedAt": "2026-12-06T09:14:21.083Z",
+      "updatedAt": "2026-12-06T09:14:27.219Z",
       "commentId": 7454710002,
       "needsResume": true
     },
