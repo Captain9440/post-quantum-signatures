@@ -20,14 +20,36 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-219-73be0c3111b8-4b859fd5e42b",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-157-ded52f575ede-acdb13eae7d4",
+            "points": "80",
+            "reason": "Substantive, load-bearing proof-body reuse beyond routine infrastructure. The downstream proof imports PR 157's GasFloor20 bundle and uses it pervasively: the singleton case is discharged directly by GasFloor20.gas_floor (152725 <= 153705 <= g); the empty and three-or-more-layer cases reuse ssound with the certified checkers S0/S3, k0, cov and the single/jins/insec security lemmas; the two-layer price reduction reuses wots with the Wu certificate, the entropy inequality, pos_le, t1, words and the Kronecker coefficient bound (packedKron directly adapts PR 157's kron proof to power-of-two bases). These are the certified coefficient, entropy and security inequalities that carry the lower-bound half of the new mixed-layer theorem, not mere citations or imports. Not band 3 because the downstream result's core novelty (the 26-row reduction, layer catalogue, two-layer security cover and split analysis) is new mathematics built on top, and the uniform floor itself is prior credited infrastructure."
+          },
+          {
+            "band": 1,
+            "id": "pr-201-d6127fe56a86-5cfa9f73b86f",
+            "points": "40",
+            "reason": "Necessary, concrete witness reuse. The downstream proof applies MixedGas.mixed_gas_152725.1.1 to project the feasible 152725-gas tuple, which supplies the entire membership half of the IsLeast statement and fixes the constant the theorem characterizes; without it the result cannot assert attainment. However, the use is a single witness projection: the mathematical content consumed is the certified parameter set rather than reusable proof machinery, and the witness could in principle be re-certified directly against the forsM predicate, so this is useful, replaceable-in-kind known material rather than substantive machinery reuse."
+          }
+        ],
+        "reason": "The downstream result (CalibratedFORS.minimumQ20, the exact 152725 mixed-layer calibrated-gas minimum) was independently verified to use both eligible dependencies in its proof body. PR 157 supplies the uniform lower-bound engine (gas_floor, wots, entropy/Kronecker bounds, ssound security checker with S0/S3 certificates) that carries the singleton, empty and many-layer cases and underpins the two-layer price reduction; this is well-supported substantive reuse beyond routine infrastructure (band 2). PR 201 supplies the attaining 152725-gas witness that fixes the theorem's constant and proves the membership half; this is a genuine, necessary use but a thin witness projection of known material (band 1). Total allocation is three bands, exactly exhausting the 120-point reserve; no duplication, artificial splitting or circular attribution was found, and no award is made beyond these two concrete uses."
+      },
       "dependencies": [
         "pr-157-ded52f575ede-acdb13eae7d4",
         "pr-201-d6127fe56a86-5cfa9f73b86f"
       ],
       "report": "reports/pr-219-73be0c3111b8-4b859fd5e42b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47687254790",
-      "updatedAt": "2026-12-06T19:21:53.082Z",
+      "updatedAt": "2026-12-06T19:21:59.831Z",
       "commentId": 7462772380,
       "needsResume": true
     },
