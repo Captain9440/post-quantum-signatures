@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-206-83ec3a0ffd21-0bc291dc4d02",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-157-ded52f575ede-acdb13eae7d4",
+            "points": "66",
+            "reason": "Substantive reuse beyond routine infrastructure: the downstream proof applies the earlier gas-floor theorem to one-layer lists, uses its security and WOTS+C checkers with their soundness proofs to certify new tables, and reuses five security rows and the universal layer certificate. These specialized bounds support the mixed-layer argument throughout; replacing them would require substantial mathematical reconstruction, not merely changing imports. The downstream shared-budget analysis for unequal layers is a distinct extension, so this is not duplicate credit for the earlier uniform-layer result."
+          }
+        ],
+        "reason": "Award two bands for demonstrated specialized mathematical reuse, not for citations or shared definitions. The evidence shows neither circular attribution nor artificial splitting: the earlier result bounds uniform layers, while the downstream result adds a new unequal-layer budget argument. The demonstrated impact supports band2, but not unusually strong band3 impact. The allocation pays 66 points from the existing 100-point reserve; the remaining 34 returns to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-157-ded52f575ede-acdb13eae7d4"
       ],
       "report": "reports/pr-206-83ec3a0ffd21-0bc291dc4d02.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47636058100",
-      "updatedAt": "2026-12-06T10:33:20.347Z",
+      "updatedAt": "2026-12-06T10:33:26.308Z",
       "commentId": 7455526932,
       "needsResume": true
     },
