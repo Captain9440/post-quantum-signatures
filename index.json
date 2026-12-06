@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Hosted kernel-checked bound: every feasible PORS+FP parameter set, at every WOTS+C radix, costs over 169,359 (2^16) / 177,809 (2^20) study-estimator gas",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-134-ce9a6d1de2a9-45c3ef4c8966",
+        "pr-188-e3fff8d71526-324c24aa719f"
+      ],
       "report": "reports/pr-215-3f1107ad2833-108cf2c58459.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47650418334",
-      "updatedAt": "2026-12-06T12:52:35.271Z",
+      "updatedAt": "2026-12-06T12:52:41.506Z",
       "commentId": 7457527758,
       "needsResume": true
     },
