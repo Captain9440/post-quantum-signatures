@@ -13,15 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WOTS+ checksum encodings are incomparable, with exact worst-case verifier work 510 / 750 / 990 at the SLH-DSA radix-16 lengths",
-      "status": "approved",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-185-9036712c85bb-51842519826f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47676205976",
-      "updatedAt": "2026-12-06T17:20:33.511Z",
+      "updatedAt": "2026-12-06T17:20:39.184Z",
       "commentId": 7452366372,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-225-f6f76bdd96b5-7d1456c9d268",
