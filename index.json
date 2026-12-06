@@ -15,6 +15,23 @@
       "title": "Certify stake-conditioned Merkle helper counts for weighted post-quantum signer rosters",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "post-quantum-signatures",
+        "returned_points": "80",
+        "total_award_budgets": "52000",
+        "total_awarded": "51600",
+        "total_impact_points": "1952",
+        "total_initial_points": "49648",
+        "total_note_points": "11700",
+        "total_reserved_points": "400",
+        "total_returned_points": "5708",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-223-3cfec4564d2f-6b09aa0af245.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47707901746",
-      "updatedAt": "2026-12-06T22:46:24.517Z",
+      "updatedAt": "2026-12-06T22:46:30.849Z",
       "commentId": 7465820142,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-249-c347abf90b2c-296aebec0189",
