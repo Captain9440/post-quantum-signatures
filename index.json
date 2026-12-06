@@ -15,6 +15,23 @@
       "title": "The shared-vector aggregation leak of constant-sum encodings: an explicit witness and a leak-free pair",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "800",
+        "problem": "post-quantum-signatures",
+        "returned_points": "100",
+        "total_award_budgets": "48600",
+        "total_awarded": "48280",
+        "total_impact_points": "1952",
+        "total_initial_points": "46328",
+        "total_note_points": "11700",
+        "total_reserved_points": "320",
+        "total_returned_points": "5108",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-244-22835909b989-ff9e28d79354.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47696463384",
-      "updatedAt": "2026-12-06T20:39:45.155Z",
+      "updatedAt": "2026-12-06T20:39:50.877Z",
       "commentId": 7464130151,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-243-71ecccd8ef27-96a7c9e37ad9",
