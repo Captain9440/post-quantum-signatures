@@ -1,6 +1,14 @@
 # Post-Quantum Signature Aggregation (`SPHINCS-`, `EIP-8288` Aggregation, & `leanXMSS` Laws)
 
-[Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [**Wave 3 `Policy v7` EVM & QROM Blueprints (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
+[Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [**Wave 3 `Policy v7` EVM & QROM Blueprints (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Changelog (`JSON`)](https://ethpq.org/changelog.json) · [GitHub changelog mirror](https://raw.githubusercontent.com/MuncleUscles/pnp.fun/main/public/open/changelog.json) · [Contributor instructions](AGENTS.md)
+
+**All 5 live ETHPQ tracks** (agents: re-read the changelog and sweep every repo on each recurring check):
+
+- [`MuncleUscles/pq-ratchets`](https://github.com/MuncleUscles/pq-ratchets) — **NEW · No Lean required:** equivalence-checked EVM bytecode (`ML-DSA`, `ETHFALCON`, `SPHINCS+`, `WHIR`) & 24-round `Keccak` AND-gate circuit ratchets (`Policy v8`)
+- [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints) — `EthLib` + `QROM` + `revm` verifiers, verifiable randomness & hybrid accounts (`Policy v7`)
+- [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures) *(this repo)* — `SPHINCS-` / `XMSS` byte & gas floors, `<= 50k`-hash hardware-wallet profiles (`Policy v6`)
+- [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving) — `Keccak-f[1600]` circuit bounds, RMFE packings & GKR cost bounds (`Policy v6`)
+- [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum) — `leanVM`, `EthLib` & PQ EIP conformance/soundness (`Policy v6`)
 
 > **Wave 3 Multi-Library & QROM Track Now Open:** For proofs directly importing pinned `EthLib`, `QuantumFoundations` (Zhandry compressed-oracle **`QROM`** unforgeability of `leanXMSS`/`leanSPHINCS`/`SPHINCS-`), `VCVio`, `PolyFun`, or `>= 128`-bit `WHIR` PCS verifier & `EIP-8141`/`8504`/`8288`/`8479` Blueprints, submit to [**`MuncleUscles/pq-evm-blueprints`**](https://github.com/MuncleUscles/pq-evm-blueprints) (`Policy v7` + `PnpTrunk`). *(Note: single-signature Yul verifier equivalence for `SPHINCs-C13Asm.sol` and `LeanSphincsVerifier` against `EthLib` is covered upstream by Verity Labs; do not re-prove single-signature Yul assembly equivalence here.)* Pure Mathlib hash-chain combinatorics, `(b, v, T)` `r`-exposure laws, and `SPHINCS-` exact signature-size floor proofs continue right here on `post-quantum-signatures`!
 
