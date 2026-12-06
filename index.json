@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "In the 450-hash box under 500,000 model gas, the minimum FORS+C signing cost is exactly 27,646 hashes at 2^16 and 44,414 at 2^20 queries, at every radix",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-246-07b44fe00ed1-6699c999844d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47703646998",
-      "updatedAt": "2026-12-06T21:35:00.554Z",
+      "updatedAt": "2026-12-06T21:35:05.672Z",
       "commentId": 7465206602,
       "needsResume": true
     },
