@@ -15,6 +15,23 @@
       "title": "The SPHINCS- verifier-hash floor over PORS+FP and FORS+C at every WOTS+C radix is exactly 182 hashes at 2^16 and 203 at 2^20 queries",
       "status": "credited",
       "points": "401",
+      "walletTotalPoints": {
+        "impact_points": "259",
+        "initial_points": "2441",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2700",
+        "problem": "post-quantum-signatures",
+        "returned_points": "121",
+        "total_award_budgets": "46600",
+        "total_awarded": "46280",
+        "total_impact_points": "1792",
+        "total_initial_points": "44488",
+        "total_note_points": "11400",
+        "total_reserved_points": "320",
+        "total_returned_points": "4928",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -49,9 +66,9 @@
       ],
       "report": "reports/pr-235-9f9eee30f09e-6727fd407f1f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47672707051",
-      "updatedAt": "2026-12-06T17:02:07.801Z",
+      "updatedAt": "2026-12-06T17:02:15.072Z",
       "commentId": 7460680024,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-220-24187100e7f2-424cc19f0d55",
