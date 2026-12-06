@@ -15,6 +15,23 @@
       "title": "The SPHINCS- FORS+C gas floor 153,705 holds at every signature budget above 2^20, also under the plain k-tree FORS predicate",
       "status": "credited",
       "points": "348",
+      "walletTotalPoints": {
+        "impact_points": "52",
+        "initial_points": "1848",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1900",
+        "problem": "post-quantum-signatures",
+        "returned_points": "328",
+        "total_award_budgets": "31400",
+        "total_awarded": "31340",
+        "total_impact_points": "1267",
+        "total_initial_points": "30073",
+        "total_note_points": "8400",
+        "total_reserved_points": "60",
+        "total_returned_points": "3273",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-178-795851899d1d-42fa312ad4d6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47592116022",
-      "updatedAt": "2026-12-06T01:45:50.244Z",
+      "updatedAt": "2026-12-06T01:45:56.250Z",
       "commentId": 7449021157,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-173-b036dd628b57-fe35379560c5",
