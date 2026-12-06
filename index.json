@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-248-9b7ecc553cef-d8b190e7e390",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-237-c2e0f6317b8f-b3b57a02d1b6",
+            "points": "80",
+            "reason": "Substantive reuse goes beyond importing the known model: the downstream proof extracts the earlier theorem's FORS+C risk certificates at (p,h,k,a,z) = (16,15,24,8,9) and (20,20,28,7,7), using them to establish feasibility of both gas-minimizing profiles. It also reuses the certified radix-6 attempts count of 82 and positive word count at (w,l,s) = (6,50,142). These discharge nontrivial obligations in the attainment half of the exact-minimum results. Replacement would require regenerating mathematical certificates, not merely restating definitions."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve. The known cost model and definitional interfaces receive no discovery credit. The concrete feasibility certificates support meaningful reuse, while the downstream universal gas lower bounds require substantial additional arguments; unusually strong impact warranting band3 is not demonstrated. The earlier witnesses and later optimality theorem have distinct mathematical content, with no demonstrated artificial splitting, circular attribution, or duplicate allocation. The remaining 40 reserve points return to the downstream contributor; the 480-point upfront payout and 600-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-237-c2e0f6317b8f-b3b57a02d1b6"
       ],
       "report": "reports/pr-248-9b7ecc553cef-d8b190e7e390.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47708304983",
-      "updatedAt": "2026-12-06T23:07:10.994Z",
+      "updatedAt": "2026-12-06T23:07:18.126Z",
       "commentId": 7465881061,
       "needsResume": true
     },
