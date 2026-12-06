@@ -13,13 +13,15 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Mixed-layer SPHINCS− headline gas minima at 65,536 and 1,048,576 signing queries",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-159-ed2c16c88a2e-0bdd0d061bb9"
+      ],
       "report": "reports/pr-207-df2a97f956c1-0de80b7b50a2.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47634868546",
-      "updatedAt": "2026-12-06T09:48:58.272Z",
+      "updatedAt": "2026-12-06T09:49:02.976Z",
       "commentId": 7455357873,
       "needsResume": true
     },
