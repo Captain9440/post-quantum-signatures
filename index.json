@@ -20,13 +20,29 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-187-bb91448efb5d-96a66907e6f6",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-183-997d02fb875d-aa96b56e2df1",
+            "points": "120",
+            "reason": "The earlier universal 3,044-byte lower bound is applied directly to prove the lower-bound half of the downstream IsLeast statement for the exact same predicate and caps. Removing it leaves certified witnesses but no certified minimum; replacing it requires a substantial universal exclusion argument, not routine infrastructure. The reused definitions and elementary security lemmas receive no separate credit. Although the records address complementary halves of one target, the downstream exact word-count and factorial-moment proofs provide substantive new witness certification, supporting meaningful reuse rather than merely artificial splitting or duplication."
+          }
+        ],
+        "reason": "Award two bands, totaling 120 points from the existing 180-point reserve. The demonstrated impact is substantive but concentrated in completing this exact-minimum result; it does not establish unusually strong broader impact warranting band3. The earlier lower bound does not depend on the downstream witness, so the attribution is not circular. Return the remaining 60 points to the downstream contributor, leaving the upfront payout unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-183-997d02fb875d-aa96b56e2df1"
       ],
       "report": "reports/pr-187-bb91448efb5d-96a66907e6f6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47608035004",
-      "updatedAt": "2026-12-06T04:59:06.982Z",
+      "updatedAt": "2026-12-06T04:59:14.276Z",
       "commentId": 7451460008,
       "needsResume": true
     },
