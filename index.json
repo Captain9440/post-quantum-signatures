@@ -15,18 +15,38 @@
       "title": "Sharp response thresholds for short 32-of-96 Merkle quorum proofs",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "46900",
+        "total_awarded": "46580",
+        "total_impact_points": "1792",
+        "total_initial_points": "44788",
+        "total_note_points": "11700",
+        "total_reserved_points": "320",
+        "total_returned_points": "4928",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-234-c3d19fc64feb-57067a48bdbf",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-234-c3d19fc64feb-57067a48bdbf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47683885828",
-      "updatedAt": "2026-12-06T18:28:08.173Z",
+      "updatedAt": "2026-12-06T18:28:14.686Z",
       "commentId": 7461430590,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-185-9036712c85bb-51842519826f",
