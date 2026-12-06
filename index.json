@@ -15,6 +15,23 @@
       "title": "Stock FORS risk at the 8-tree operating point and two exact FORS+C cost witnesses",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3600",
+        "problem": "post-quantum-signatures",
+        "returned_points": "660",
+        "total_award_budgets": "38700",
+        "total_awarded": "38640",
+        "total_impact_points": "1387",
+        "total_initial_points": "37253",
+        "total_note_points": "10500",
+        "total_reserved_points": "60",
+        "total_returned_points": "4193",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-153-c4fcfc667e95-5ed3f869d949.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47624725273",
-      "updatedAt": "2026-12-06T08:07:32.284Z",
+      "updatedAt": "2026-12-06T08:07:38.084Z",
       "commentId": 7453936085,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-150-3a58b6bc1e84-961ac8eea958",
