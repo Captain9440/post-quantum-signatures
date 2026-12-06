@@ -15,6 +15,23 @@
       "title": "Kernel-checked exact extremes of k-of-n committee Merkle-forest deduplication",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "800",
+        "problem": "post-quantum-signatures",
+        "returned_points": "100",
+        "total_award_budgets": "43100",
+        "total_awarded": "42960",
+        "total_impact_points": "1613",
+        "total_initial_points": "41347",
+        "total_note_points": "11100",
+        "total_reserved_points": "140",
+        "total_returned_points": "4647",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-213-dd5badc806f9-d6b97d10bb32.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47648811538",
-      "updatedAt": "2026-12-06T12:39:48.003Z",
+      "updatedAt": "2026-12-06T12:39:55.573Z",
       "commentId": 7457304642,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-212-efe0fed5b17d-45be0390502a",
