@@ -15,13 +15,30 @@
       "title": "Exact signing-latency tails and sub-10M deadline reversals across the credited SPHINCS- FORS+C frontier",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "43700",
+        "total_awarded": "43440",
+        "total_impact_points": "1613",
+        "total_initial_points": "41827",
+        "total_note_points": "11100",
+        "total_reserved_points": "260",
+        "total_returned_points": "4647",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-218-e295c88e6646-09c414248f23.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47652634306",
-      "updatedAt": "2026-12-06T13:19:48.505Z",
+      "updatedAt": "2026-12-06T13:19:53.289Z",
       "commentId": 7457837774,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-215-3f1107ad2833-108cf2c58459",
