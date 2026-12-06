@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-224-c693c6ef2abb-60e4396188ae",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-188-e3fff8d71526-324c24aa719f",
+            "points": "80",
+            "reason": "Substantive reuse extends beyond importing definitions or establishing non-vacuity. The downstream exclusion proof uses the exact count bounds o16 and o20 for trees (9,13) and (8,16), together with costLB, to obtain signing-cost constraints in the remaining parameter cells. It also adapts the earlier Octopus evaluation machinery in mainT and octJ to certify additional tree counts. Replacing these artifacts would require reconstructing mathematical certificates and evaluation proofs, not merely restating the model. The witnesses support only non-vacuity and do not independently justify this band. Credit is for demonstrated reuse, not discovery of the previously known packing technique."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve; return the remaining 40 points to the downstream contributor, leaving the upfront payout unchanged. The earlier exact-chooser membership result and the downstream all-radix hash lower bound have distinct mathematical content. The evidence supports neither artificial splitting nor circular attribution, and overlapping model definitions and known techniques are not separately rewarded. The demonstrated reuse warrants band2, but does not establish unusually strong impact sufficient for band3. No recursive allocation is made."
+      },
       "dependencies": [
         "pr-188-e3fff8d71526-324c24aa719f"
       ],
       "report": "reports/pr-224-c693c6ef2abb-60e4396188ae.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47664077281",
-      "updatedAt": "2026-12-06T15:35:11.089Z",
+      "updatedAt": "2026-12-06T15:35:16.795Z",
       "commentId": 7459455145,
       "needsResume": true
     },
