@@ -20,14 +20,36 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-235-9f9eee30f09e-6727fd407f1f",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-224-c693c6ef2abb-60e4396188ae",
+            "points": "66",
+            "reason": "Substantive reuse beyond routine infrastructure: the downstream proof applies the earlier all-radix PORS+FP lower bound unchanged as one entire branch of its combined minimum theorem. It also uses the layer/signer coupling in the new FORS+C bound, upward-rounded starting-mass bounds in the new risk certificates, and concrete Octopus bounds for attainment. Replacing these would require substantial mathematical reconstruction. Separate lower-bound and attainment bundles have documented source and memory constraints, and the downstream adds genuine attainment and FORS+C results rather than merely repackaging the earlier theorem. This supports band2, not unusually strong band3 impact."
+          },
+          {
+            "band": 1,
+            "id": "pr-188-e3fff8d71526-324c24aa719f",
+            "points": "33",
+            "reason": "Useful but replaceable infrastructure is concretely reused in attainment: the downstream extracts the exact Octopus cost 323303 at tree parameters (9,13) and cutoff 83, uses the positive count at cutoff 82, and applies count monotonicity and cost bounds to verify chooser acceptance, rejection of earlier cutoffs, and the signer cap. These are actual mathematical inputs, not just imported definitions. The model and established counting methods receive modest infrastructure credit only; this award does not duplicate credit for the PORS+FP lower bound allocated to the other artifact."
+          }
+        ],
+        "reason": "The evidence supports two distinct reuse roles totaling three bands: 99 points from the downstream result's existing 100-point reserve. The remaining 1 point returns to the downstream contributor; the 400-point upfront payout remains unchanged. The dependency direction is acyclic, and the allocations neither reward citations or identity arrangements nor recursively propagate credit to earlier sources."
+      },
       "dependencies": [
         "pr-188-e3fff8d71526-324c24aa719f",
         "pr-224-c693c6ef2abb-60e4396188ae"
       ],
       "report": "reports/pr-235-9f9eee30f09e-6727fd407f1f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47672707051",
-      "updatedAt": "2026-12-06T16:56:46.610Z",
+      "updatedAt": "2026-12-06T16:56:53.030Z",
       "commentId": 7460680024,
       "needsResume": true
     },
