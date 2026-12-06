@@ -15,6 +15,23 @@
       "title": "PORS+FP verifier-hash lower bound at every WOTS+C radix: no feasible parameter set verifies in fewer than 182 hashes at 2^16 or 203 at 2^20 queries",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "160",
+        "initial_points": "2040",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2200",
+        "problem": "post-quantum-signatures",
+        "returned_points": "120",
+        "total_award_budgets": "45200",
+        "total_awarded": "44880",
+        "total_impact_points": "1693",
+        "total_initial_points": "43187",
+        "total_note_points": "11400",
+        "total_reserved_points": "320",
+        "total_returned_points": "4747",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-224-c693c6ef2abb-60e4396188ae.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47664077281",
-      "updatedAt": "2026-12-06T15:39:56.313Z",
+      "updatedAt": "2026-12-06T15:40:02.639Z",
       "commentId": 7459455145,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-214-20e608527418-6b22dce147c2",
