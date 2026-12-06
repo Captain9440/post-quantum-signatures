@@ -15,6 +15,23 @@
       "title": "Exact byte and hash savings from adjacent signer paths, with a joint single-claim crossover census",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1800",
+        "problem": "post-quantum-signatures",
+        "returned_points": "360",
+        "total_award_budgets": "42600",
+        "total_awarded": "42460",
+        "total_impact_points": "1613",
+        "total_initial_points": "40847",
+        "total_note_points": "11100",
+        "total_reserved_points": "140",
+        "total_returned_points": "4547",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-193-971bab560816-bb8b4956b4d9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47645726404",
-      "updatedAt": "2026-12-06T12:04:36.292Z",
+      "updatedAt": "2026-12-06T12:04:42.414Z",
       "commentId": 7456869308,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-211-b434f4d61cf8-08c4428156b6",
