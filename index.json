@@ -15,6 +15,23 @@
       "title": "The pure FORS+C signature-size floor at 65,536 signatures is exactly 3,044 bytes: a kernel-checked attaining parameter set, and 3,256 bytes at 2^20",
       "status": "credited",
       "points": "780",
+      "walletTotalPoints": {
+        "impact_points": "172",
+        "initial_points": "3228",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3400",
+        "problem": "post-quantum-signatures",
+        "returned_points": "508",
+        "total_award_budgets": "34900",
+        "total_awarded": "34840",
+        "total_impact_points": "1387",
+        "total_initial_points": "33453",
+        "total_note_points": "9000",
+        "total_reserved_points": "60",
+        "total_returned_points": "3733",
+        "transferable": false
+      },
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-187-bb91448efb5d-96a66907e6f6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47608035004",
-      "updatedAt": "2026-12-06T05:03:31.753Z",
+      "updatedAt": "2026-12-06T05:03:38.411Z",
       "commentId": 7451460008,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-182-e373c06d0b66-32b15816cdad",
