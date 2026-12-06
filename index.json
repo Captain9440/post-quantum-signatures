@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact 152,725 calibrated gas minimum for mixed FORS+C at 1,048,576 signing queries",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-219-73be0c3111b8-4b859fd5e42b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47687254790",
-      "updatedAt": "2026-12-06T19:14:07.280Z",
+      "updatedAt": "2026-12-06T19:14:12.981Z",
       "commentId": 7462772380,
       "needsResume": true
     },
