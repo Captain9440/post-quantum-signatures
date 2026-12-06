@@ -15,6 +15,23 @@
       "title": "The SPHINCS- signature-size floor at power-of-two WOTS+C radices is exactly 2,920 bytes at 2^16 and 3,096 bytes at 2^20 queries, over PORS+FP and FORS+C",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "80",
+        "initial_points": "1040",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1120",
+        "problem": "post-quantum-signatures",
+        "returned_points": "80",
+        "total_award_budgets": "42000",
+        "total_awarded": "41860",
+        "total_impact_points": "1613",
+        "total_initial_points": "40247",
+        "total_note_points": "11100",
+        "total_reserved_points": "140",
+        "total_returned_points": "4427",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-211-b434f4d61cf8-08c4428156b6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47642167715",
-      "updatedAt": "2026-12-06T11:37:41.986Z",
+      "updatedAt": "2026-12-06T11:37:48.458Z",
       "commentId": 7456371302,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-208-748572e58f68-6f449b91fcfd",
