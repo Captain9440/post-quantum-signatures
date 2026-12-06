@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "A gas floor for mixed hypertree layers: every pure FORS+C parameter set at 1,048,576 signatures costs at least 151,807 gas, 0.6% under the 152,725 witness",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-157-ded52f575ede-acdb13eae7d4"
+      ],
       "report": "reports/pr-206-83ec3a0ffd21-0bc291dc4d02.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47636058100",
-      "updatedAt": "2026-12-06T10:21:43.143Z",
+      "updatedAt": "2026-12-06T10:21:49.680Z",
       "commentId": 7455526932,
       "needsResume": true
     },
