@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-243-71ecccd8ef27-96a7c9e37ad9",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-181-b10a5eb1ace1-59e1066f8702",
+            "points": "40",
+            "reason": "The downstream proof substantively uses this artifact: its exact expectation defines the security condition, its mass and average definitions support the binomial-window bounds, and risk_antitone in stair_ok extends refuted corners to all dominated parameters. This is meaningful mathematical reuse beyond an import or citation. However, the artifact explicitly replays an existing public fork component, with the new contribution consisting of packaging, verification and filing. The underlying proof was already available for replacement, so modest infrastructure impact is supported, without discovery credit. These interconnected uses receive one award rather than separate awards for definitions and lemmas."
+          }
+        ],
+        "reason": "Allocate one band, paying 40 points from the downstream result's existing 120-point reserve. The evidence supports useful, replaceable infrastructure, but does not establish additional mathematical contribution by this replay sufficient for a higher band. Its origin as one component of a larger certificate warrants avoiding duplicated credit; the concrete use in the mixed-layer gas-floor proof nevertheless supports a modest award. No circular attribution is evidenced. Identity and account arrangements have no bearing on this assessment. The remaining 80 reserve points return to the downstream contributor, the existing 480-point upfront payout remains unchanged, and the fixed 600-point total budget is preserved without recursive propagation."
+      },
       "dependencies": [
         "pr-181-b10a5eb1ace1-59e1066f8702"
       ],
       "report": "reports/pr-243-71ecccd8ef27-96a7c9e37ad9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47692215485",
-      "updatedAt": "2026-12-06T20:18:59.082Z",
+      "updatedAt": "2026-12-06T20:19:04.654Z",
       "commentId": 7463505673,
       "needsResume": true
     },
