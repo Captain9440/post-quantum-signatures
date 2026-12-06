@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "PORS+FP verifier-hash lower bound at every WOTS+C radix: no feasible parameter set verifies in fewer than 182 hashes at 2^16 or 203 at 2^20 queries",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-224-c693c6ef2abb-60e4396188ae.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47664077281",
-      "updatedAt": "2026-12-06T15:31:15.135Z",
+      "updatedAt": "2026-12-06T15:31:20.628Z",
       "commentId": 7459455145,
       "needsResume": true
     },
