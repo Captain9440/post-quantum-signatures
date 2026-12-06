@@ -15,18 +15,38 @@
       "title": "The single-tree signing window is exactly open at height 14: a 3,188-byte, 355-hash WOTS+C layer with a universal 29-chain capacity impossibility",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "32200",
+        "total_awarded": "32140",
+        "total_impact_points": "1267",
+        "total_initial_points": "30873",
+        "total_note_points": "8700",
+        "total_reserved_points": "60",
+        "total_returned_points": "3373",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-133-a009d0905ec1-dd4e7035421b",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-133-a009d0905ec1-dd4e7035421b.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47596321598",
-      "updatedAt": "2026-12-06T02:16:50.274Z",
+      "updatedAt": "2026-12-06T02:16:56.446Z",
       "commentId": 7449665069,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-171-fcadf5b8613d-b5e6ffe557dc",
