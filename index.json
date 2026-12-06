@@ -15,6 +15,23 @@
       "title": "Self-contained constant-sum WOTS+C layer pigeonhole bound and 112-bit capacity ceiling",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "60",
+        "total_award_budgets": "44600",
+        "total_awarded": "44280",
+        "total_impact_points": "1613",
+        "total_initial_points": "42667",
+        "total_note_points": "11400",
+        "total_reserved_points": "320",
+        "total_returned_points": "4707",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-214-20e608527418-6b22dce147c2.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47661083650",
-      "updatedAt": "2026-12-06T15:01:04.845Z",
+      "updatedAt": "2026-12-06T15:01:10.645Z",
       "commentId": 7459028920,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-210-4f0e697bf7f7-bc25b8d6e42e",
