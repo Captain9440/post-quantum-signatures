@@ -15,6 +15,23 @@
       "title": "Hard signing budgets for 2984-byte PORS profiles and a deadline-dependent reversal on the q20 frontier",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1800",
+        "problem": "post-quantum-signatures",
+        "returned_points": "360",
+        "total_award_budgets": "31900",
+        "total_awarded": "31840",
+        "total_impact_points": "1267",
+        "total_initial_points": "30573",
+        "total_note_points": "8400",
+        "total_reserved_points": "60",
+        "total_returned_points": "3373",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-171-fcadf5b8613d-b5e6ffe557dc.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47594834806",
-      "updatedAt": "2026-12-06T02:03:36.006Z",
+      "updatedAt": "2026-12-06T02:03:42.014Z",
       "commentId": 7449440900,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-178-795851899d1d-42fa312ad4d6",
