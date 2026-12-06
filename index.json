@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Mixed hypertree layers do not help PORS+FP: at least 164,348 (2^16) and 173,626 (2^20) calibrated gas for every parameter set",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-243-71ecccd8ef27-96a7c9e37ad9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47692215485",
-      "updatedAt": "2026-12-06T20:14:15.426Z",
+      "updatedAt": "2026-12-06T20:14:20.706Z",
       "commentId": 7463505673,
       "needsResume": true
     },
