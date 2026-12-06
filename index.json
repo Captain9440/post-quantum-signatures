@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-211-b434f4d61cf8-08c4428156b6",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-188-e3fff8d71526-324c24aa719f",
+            "points": "80",
+            "reason": "Substantive reuse extends beyond importing definitions or attaching an attainment lemma: witnesses supplies the exact feasible points needed for IsLeast, Oct.octG computes counts excluding ten residual lower-bound cells, wex supplies exact radix-32 word counts, and cmono/costLB convert count bounds into grinding-cost exclusions. Replacing this artifact would require reconstructing verified chooser membership and exact-count machinery, not routine substitution. The earlier bundle has a standalone membership result, and its general counting tools are reused in the new lower-bound argument, so the evidence supports meaningful reuse rather than an artificial split alone. Credit is limited to this demonstrated contribution, not discovery of the inherited parameter points or packing techniques."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the downstream result's existing 120-point reserve. The concrete attainment and lower-bound uses support band2, but the evidence does not demonstrate unusually strong impact warranting band3. The membership/lower-bound separation and stated source-size constraint are not themselves grounds for credit; the substantive mathematical reuse is decisive. No circular attribution or duplicate allocation is evidenced. The remaining 40 points return to the downstream contributor, the existing 480-point upfront payout remains unchanged, and no additional issuance or recursive propagation occurs."
+      },
       "dependencies": [
         "pr-188-e3fff8d71526-324c24aa719f"
       ],
       "report": "reports/pr-211-b434f4d61cf8-08c4428156b6.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47642167715",
-      "updatedAt": "2026-12-06T11:32:35.800Z",
+      "updatedAt": "2026-12-06T11:32:42.101Z",
       "commentId": 7456371302,
       "needsResume": true
     },
