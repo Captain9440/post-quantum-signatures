@@ -15,6 +15,23 @@
       "title": "Exact 3,176-byte FORS+C floor at 65,536 signing queries under the upstream plain k-tree predicate",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "post-quantum-signatures",
+        "returned_points": "120",
+        "total_award_budgets": "49200",
+        "total_awarded": "48880",
+        "total_impact_points": "1952",
+        "total_initial_points": "46928",
+        "total_note_points": "11700",
+        "total_reserved_points": "320",
+        "total_returned_points": "5228",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-245-d3fae61e0e1e-35e4b7316f19.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47696938086",
-      "updatedAt": "2026-12-06T20:57:22.379Z",
+      "updatedAt": "2026-12-06T20:57:28.200Z",
       "commentId": 7464213049,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-244-22835909b989-ff9e28d79354",
