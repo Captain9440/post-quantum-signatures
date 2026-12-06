@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-246-07b44fe00ed1-6699c999844d",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-237-c2e0f6317b8f-b3b57a02d1b6",
+            "points": "52",
+            "reason": "Substantive, non-replaceable reuse in the proof body of pr-246. The downstream theorem is stated entirely in pr-237's definitions (prof, fSign, fVer, fBytes, tgas, sgas, unfolded via profD and gasD), and attainment of both minima (27,646 and 44,414) is discharged by pr-237's Wallet.result profiles P1 and P4 via pinD. Additionally, w2 supplies the exact radix-2 word counts used in the lower-bound argument, and frc, S, dF, dFe are used by the kernel-evaluated bisection tables. Without pr-237 neither IsLeast statement could be formulated or attained, and the lower-bound machinery would lose its radix-2 word-count foundation. This is genuine mathematical reuse beyond routine infrastructure or citation-only reference, but not the unusually strong, pervasive dependence that would justify the top band: the core lower-bound design (byte ceiling, three budgets, three radix classes, certificate table) is new in pr-246, and much of the supporting lemma machinery comes from other records (pr-224, pr-211, pr-137, hrishikeshio's certificate) rather than pr-237."
+          }
+        ],
+        "reason": "Only one eligible earlier artifact, pr-237, was actually used, and its use is substantive: the downstream result pr-246 is a matching lower bound whose statement, attainment witnesses, gas model, and radix-2 word-count machinery all come from pr-237, verified in the proof body. A single band2 allocation (26 points from the 80-point reserve) reflects meaningful, well-evidenced reuse without over-crediting, since the new lower-bound certificate design is the downstream record's own contribution. The remaining reserve returns to the downstream contributor; no other allocations are warranted because no other earlier artifacts appear in the eligible list with demonstrated proof-body use."
+      },
       "dependencies": [
         "pr-237-c2e0f6317b8f-b3b57a02d1b6"
       ],
       "report": "reports/pr-246-07b44fe00ed1-6699c999844d.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47703646998",
-      "updatedAt": "2026-12-06T21:48:05.741Z",
+      "updatedAt": "2026-12-06T21:48:11.455Z",
       "commentId": 7465206602,
       "needsResume": true
     },
