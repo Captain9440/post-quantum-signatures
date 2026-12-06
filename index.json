@@ -15,6 +15,23 @@
       "title": "Prove the lower half of the pure FORS+C signature-size floor at 65,536 signatures: no parameter set below 3,044 bytes within 450 verifier hashes",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "52",
+        "initial_points": "2448",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2500",
+        "problem": "post-quantum-signatures",
+        "returned_points": "448",
+        "total_award_budgets": "34000",
+        "total_awarded": "33940",
+        "total_impact_points": "1267",
+        "total_initial_points": "32673",
+        "total_note_points": "9000",
+        "total_reserved_points": "60",
+        "total_returned_points": "3673",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-183-997d02fb875d-aa96b56e2df1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47603389260",
-      "updatedAt": "2026-12-06T03:52:46.025Z",
+      "updatedAt": "2026-12-06T03:52:52.359Z",
       "commentId": 7450718680,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-184-dc6aa543351e-6945cbe6b20f",
