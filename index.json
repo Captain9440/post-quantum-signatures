@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "PORS+FP all-radix floor witnesses: 2,792 bytes at q16 and 3,000 at q20, kernel-checked at radices 24 and 22",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-294-0b343432a35d-848f93d50330.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47789083123",
-      "updatedAt": "2026-12-07T10:06:56.107Z",
+      "updatedAt": "2026-12-07T10:07:03.474Z",
       "commentId": 7477477827,
       "needsResume": true
     },
