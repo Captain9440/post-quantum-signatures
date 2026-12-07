@@ -20,7 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-267-15f1108d97d1-bbff993df4d1",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-262-3c70581ee396-87414aa61ccf",
+            "points": "40",
+            "reason": "The downstream proof body uses ParetoS.result as the whole lower-bound half. The cuts (B<=3223 forces H>=351, B<=3127 forces H>=381 at 2^20, B<=2800 forces H>=351 at 2^16) are applied via lb to give the lower halves of both IsLeast statements, and via rs to give the three negative rung verdicts. pP is also the predicate that the downstream cap and wt are built on. This is substantive reuse of a hard 44-row kernel-table result that cannot be cheaply replaced. Band 2 rather than 3 because the downstream result is an attainment step, the cuts are specific to these thresholds, and the same contributor authored both, which is treated identically to cross-identity reuse."
+          },
+          {
+            "band": 1,
+            "id": "pr-188-e3fff8d71526-324c24aa719f",
+            "points": "20",
+            "reason": "The downstream mem lemma and the witnesses reuse pr-188's model definitions and lemmas (attw, wex, sgD, chD, accD, gasA, cmono, costLB, o16, o20, sec16, sec20, and the tree costs 323,303 and 383,848). This is genuine proof-body use, but it is mostly shared model infrastructure that is replaceable in principle and is already carried through pr-262's predicate, so it earns only band 1."
+          }
+        ],
+        "reason": "Two of the three verified dependencies show meaningful proof-body reuse. pr-262 supplies the full lower-bound half and the predicate; pr-188 supplies the model and chooser machinery. pr-134's contribution (the two risk-sum certificates, which are real but narrow and enter only as inputs to sec16/sec20 conversions) is not allocated. The downstream result is incremental attainment plus IsLeast packaging over inherited values, so the allocation uses 3 of 3 bands. That is at the ceiling but not above it, and no unusually strong band 3 impact is demonstrated. pr-134 gets band 0 because its use is a routine input already counted through pr-188's conversions and is a narrow, replaceable certificate."
+      },
       "dependencies": [
         "pr-134-ce9a6d1de2a9-45c3ef4c8966",
         "pr-188-e3fff8d71526-324c24aa719f",
@@ -28,7 +50,7 @@
       ],
       "report": "reports/pr-267-15f1108d97d1-bbff993df4d1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47746115942",
-      "updatedAt": "2026-12-07T05:24:40.853Z",
+      "updatedAt": "2026-12-07T05:24:47.554Z",
       "commentId": 7471310844,
       "needsResume": true
     },
