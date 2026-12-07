@@ -20,11 +20,20 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-291-eb2dcb959082-aa0012899bbf",
+        "status": "settled",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "60",
+        "allocations": [],
+        "reason": "No verified direct dependency; the unused reserve returns to the result's contributor."
+      },
       "dependencies": [],
       "report": "reports/pr-291-eb2dcb959082-aa0012899bbf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47791245479",
-      "updatedAt": "2026-12-07T11:01:45.022Z",
+      "updatedAt": "2026-12-07T11:01:49.531Z",
       "commentId": 7477792517,
       "needsResume": true
     },
