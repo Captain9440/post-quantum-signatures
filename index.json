@@ -15,6 +15,23 @@
       "title": "Balanced retry caps improve two independent WOTS+C/FORS+C signing jobs",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "post-quantum-signatures",
+        "returned_points": "60",
+        "total_award_budgets": "65700",
+        "total_awarded": "64920",
+        "total_impact_points": "2411",
+        "total_initial_points": "62509",
+        "total_note_points": "14100",
+        "total_reserved_points": "780",
+        "total_returned_points": "7129",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-289-8348d17cd9c9-bf222f9e2db5.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47784095561",
-      "updatedAt": "2026-12-07T09:27:59.763Z",
+      "updatedAt": "2026-12-07T09:28:05.636Z",
       "commentId": 7476758709,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
