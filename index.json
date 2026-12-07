@@ -15,18 +15,38 @@
       "title": "Exact mixed-layer PORS+FP power-of-two byte floors (2,824 / 3,080 B) and contract-ops gas floors (174,111 / 183,550)",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "61300",
+        "total_awarded": "60520",
+        "total_impact_points": "2171",
+        "total_initial_points": "58349",
+        "total_note_points": "13800",
+        "total_reserved_points": "780",
+        "total_returned_points": "6549",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-276-d70bf3cd47d7-419e0578b0e4",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-276-d70bf3cd47d7-419e0578b0e4.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47749855775",
-      "updatedAt": "2026-12-07T06:09:10.268Z",
+      "updatedAt": "2026-12-07T06:09:17.420Z",
       "commentId": 7471827838,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
