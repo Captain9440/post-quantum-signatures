@@ -15,6 +15,23 @@
       "title": "leanSig parameter certificate: legacy target-sum sets miss the paper's randomness bound at the implemented retry cap; the lifetime-2^32 set meets all four",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1860",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1860",
+        "problem": "post-quantum-signatures",
+        "returned_points": "340",
+        "total_award_budgets": "63200",
+        "total_awarded": "62300",
+        "total_impact_points": "2291",
+        "total_initial_points": "60009",
+        "total_note_points": "13800",
+        "total_reserved_points": "900",
+        "total_returned_points": "6689",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-282-cd61d67e03c4-87aa2132b40f.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47758920370",
-      "updatedAt": "2026-12-07T07:34:32.576Z",
+      "updatedAt": "2026-12-07T07:34:38.953Z",
       "commentId": 7473109175,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
