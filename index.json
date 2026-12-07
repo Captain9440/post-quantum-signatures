@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-300-72c09feeb4e7-47f4f68e1c82",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-237-c2e0f6317b8f-b3b57a02d1b6",
+            "points": "40",
+            "reason": "Substantive infrastructure reuse is demonstrated: the downstream layer-table proof uses wex and wn to obtain exact word counts across radices and target sums; words and attempts determine admissibility and signing costs; fsec supplies the feasibility predicate; and gasD exposes the gas branches used in the budget inequalities. This is useful mathematical support, not merely an import or citation. However, these components formalize known mathematics and inherited model conventions and are replaceable by equivalent definitions and counting lemmas. The seven earlier witness profiles are not used to establish the new lower bounds, and eliminating Wallet.result while ignoring its conclusions adds no impact. The evidence therefore supports modest infrastructure credit, not discovery credit or a higher band."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the downstream result's existing 120-point reserve. The substantive new lower-bound machinery—weighted layer bounds, height aggregation and exceptional-cell dynamic programming—belongs to the downstream work rather than the eligible earlier artifact. The supplied attribution does not justify treating inherited material as a new discovery, nor does the nominal use of the earlier final theorem justify additional credit. No additional award is supported by artificial splitting, circular attribution or duplicated components. The remaining 80 reserve points return to the downstream contributor; the 480-point upfront payout remains unchanged, the fixed 600-point total is preserved, and no recursive propagation occurs."
+      },
       "dependencies": [
         "pr-237-c2e0f6317b8f-b3b57a02d1b6"
       ],
       "report": "reports/pr-300-72c09feeb4e7-47f4f68e1c82.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47799365351",
-      "updatedAt": "2026-12-07T12:36:43.928Z",
+      "updatedAt": "2026-12-07T12:36:51.752Z",
       "commentId": 7478963005,
       "needsResume": true
     },
