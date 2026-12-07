@@ -13,13 +13,17 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Reconciling the two signing-hash models: compute_signing_time, fSign, and the README table's ledger figures",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-237-c2e0f6317b8f-b3b57a02d1b6",
+        "pr-132-342b6ea46752-a171af0214e9",
+        "pr-249-c347abf90b2c-296aebec0189"
+      ],
       "report": "reports/pr-307-5f0ff677e7a9-ef8f280261a8.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47815036306",
-      "updatedAt": "2026-12-07T13:00:47.328Z",
+      "updatedAt": "2026-12-07T13:00:54.337Z",
       "commentId": 7481247828,
       "needsResume": true
     },
