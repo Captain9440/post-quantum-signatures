@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact SLH-DSA hypertree bundle variance and worst case: pair-counting second moment and kernel-checked 128f/256f bounds (GoalBundleVariance)",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-302-4b1f91aac7e0-147fd48254db.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47816567123",
-      "updatedAt": "2026-12-07T13:30:56.348Z",
+      "updatedAt": "2026-12-07T13:31:03.008Z",
       "commentId": 7481465070,
       "needsResume": true
     },
