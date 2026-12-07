@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Full-tree SPHINCS signing within 50,000 Keccak permutations at the two standard query budgets",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-279-289597ac394b-788d3bcf8d69"
+      ],
       "report": "reports/pr-287-881e03e7c268-66c518db4183.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47791163446",
-      "updatedAt": "2026-12-07T10:33:14.623Z",
+      "updatedAt": "2026-12-07T10:33:20.318Z",
       "commentId": 7477780071,
       "needsResume": true
     },
