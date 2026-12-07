@@ -15,6 +15,23 @@
       "title": "A shared-vector aggregate of three or more signatures is not pairwise auditable",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2000",
+        "problem": "post-quantum-signatures",
+        "returned_points": "340",
+        "total_award_budgets": "65400",
+        "total_awarded": "64500",
+        "total_impact_points": "2371",
+        "total_initial_points": "62129",
+        "total_note_points": "14100",
+        "total_reserved_points": "900",
+        "total_returned_points": "6989",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-288-80b1b829fffd-243d652da0fe.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47783220791",
-      "updatedAt": "2026-12-07T09:09:12.169Z",
+      "updatedAt": "2026-12-07T09:09:18.255Z",
       "commentId": 7476633917,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
