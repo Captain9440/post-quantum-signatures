@@ -15,18 +15,38 @@
       "title": "Certify 50,000-hash signing deadline probabilities for seven credited FORS+C profiles",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "54200",
+        "total_awarded": "53680",
+        "total_impact_points": "1952",
+        "total_initial_points": "51728",
+        "total_note_points": "12300",
+        "total_reserved_points": "520",
+        "total_returned_points": "5908",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-252-1d45afcc2110-d11a88ba368a",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-252-1d45afcc2110-d11a88ba368a.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47711961551",
-      "updatedAt": "2026-12-07T00:14:29.459Z",
+      "updatedAt": "2026-12-07T00:14:35.866Z",
       "commentId": 7466403713,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-253-319055111234-6b38da383ec4",
