@@ -15,6 +15,23 @@
       "title": "Plain k-tree FORS+C gas minima at a 50,000-hash signer are 245,600 at 2^16 queries and 286,080 at 2^20",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3300",
+        "problem": "post-quantum-signatures",
+        "returned_points": "660",
+        "total_award_budgets": "62300",
+        "total_awarded": "61400",
+        "total_impact_points": "2171",
+        "total_initial_points": "59229",
+        "total_note_points": "13800",
+        "total_reserved_points": "900",
+        "total_returned_points": "6629",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-281-d62bddfbf8a1-fcc949172e08.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47757790919",
-      "updatedAt": "2026-12-07T07:01:20.047Z",
+      "updatedAt": "2026-12-07T07:01:26.972Z",
       "commentId": 7472946943,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
