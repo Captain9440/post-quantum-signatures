@@ -10,16 +10,18 @@
       "wallet": "0x8A1Ab975A73F1AD2393Fdd5D788a2fEe6959BAC3",
       "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
       "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
-      "title": "Submission PR #217",
-      "status": "verifying",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "A gas floor for mixed hypertree layers at 65,536 signatures: no pure FORS+C parameter set below 134,547 gas, pinching the uniform floor",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-217-43e016e40b09-63b9961fd203.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47728089605",
-      "updatedAt": "2026-12-07T01:28:54.624Z",
+      "updatedAt": "2026-12-07T01:29:12.178Z",
       "commentId": 7468737584,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-261-19e319f84d2b-b38a25ad8802",
