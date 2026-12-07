@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Every mixed-layer FORS+C configuration under 500,000 EIP-7623 gas needs at least 14,783 signing hashes at 2^16 and 19,147 at 2^20, with no verifier-hash cap",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-237-c2e0f6317b8f-b3b57a02d1b6"
       ],
       "report": "reports/pr-300-72c09feeb4e7-47f4f68e1c82.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47799365351",
-      "updatedAt": "2026-12-07T12:34:24.936Z",
+      "updatedAt": "2026-12-07T12:34:32.469Z",
       "commentId": 7478963005,
       "needsResume": true
     },
