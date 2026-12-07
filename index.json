@@ -20,7 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-263-45476a1530f1-eba8e2009089",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-260-4d20a7d4599b-60508f3cc324",
+            "points": "80",
+            "reason": "Substantive reuse beyond routine infrastructure: the downstream layer exclusion consumes the certified per-chain-count deficit floor vm, its antitonicity, vm(l)+l >= 105, radix floors wm/mn, and the stair and stars-and-bars tests. These facts constrain the remaining signer, verifier, byte and gas budgets in the cut table and supply the documented improvement from the earlier coarse bound to 174,111 and 184,724. Credit is for those demonstrated constraints, not unused attainment tables or discovery of standard counting techniques. The layer theorem has independently meaningful mathematical content; its planned downstream use alone does not establish artificial splitting."
+          },
+          {
+            "band": 1,
+            "id": "pr-224-c693c6ef2abb-60e4396188ae",
+            "points": "40",
+            "reason": "Useful, replaceable proof infrastructure is concretely reused: octJ certifies the downstream exact Octopus counts, F917 supplies cost bounds in the exceptional (9,17) case, and insec with the rounded-mass machinery certifies excluded security heights. This is mathematical use rather than an import-only dependency. The verifier-floor theorem receives no impact credit because the table also closes with its cut set to zero. The award is modest because much of the reused machinery adapts or copies earlier counting and probability infrastructure."
+          }
+        ],
+        "reason": "Allocate three bands total, paying 120 points from the downstream result's existing 120-point reserve. The upfront 480-point payout and fixed 600-point total remain unchanged; no recursive propagation occurs. The unawarded model bundle is genuinely useful through its chooser clauses, count-to-cost lemmas, evaluator and exact cost witness, but much of that use is replaceable known infrastructure. Under the global ceiling, the stronger demonstrated layer reuse and the distinct counting/security support take priority. Shared infrastructure is not credited twice through overlapping bundles, and no award rests on citations, account arrangements, circular attribution or the already-known numerical minima. No unusually strong impact warranting band3 is demonstrated."
+      },
       "dependencies": [
         "pr-188-e3fff8d71526-324c24aa719f",
         "pr-224-c693c6ef2abb-60e4396188ae",
@@ -28,7 +50,7 @@
       ],
       "report": "reports/pr-263-45476a1530f1-eba8e2009089.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47737202843",
-      "updatedAt": "2026-12-07T03:45:46.563Z",
+      "updatedAt": "2026-12-07T03:45:55.510Z",
       "commentId": 7470051175,
       "needsResume": true
     },
