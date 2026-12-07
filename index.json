@@ -15,15 +15,32 @@
       "title": "Close the SPHINCS- FORS+C EIP-7623 gas floor at 2^16 signatures under the plain k-tree predicate: G* = 135,191 (lower bound and attaining witness)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "68100",
+        "total_awarded": "67200",
+        "total_impact_points": "2411",
+        "total_initial_points": "64789",
+        "total_note_points": "15000",
+        "total_reserved_points": "900",
+        "total_returned_points": "7309",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-166-acb2d546e21e-50420ae79412"
       ],
       "report": "reports/pr-199-63ed3470f3a4-a4c339ba4ef9.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47796619648",
-      "updatedAt": "2026-12-07T12:03:49.788Z",
+      "updatedAt": "2026-12-07T12:03:56.016Z",
       "commentId": 7478564920,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
