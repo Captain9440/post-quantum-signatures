@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-302-4b1f91aac7e0-147fd48254db",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-259-b5ade994405b-4b37dc52b101",
+            "points": "40",
+            "reason": "The downstream proof substantively reuses the exact earlier artifact: card_avoid and U_eq_sum_indicator support cross-depth occupancy pair counting; sum_U supplies first-moment terms in the sum-of-squares calculation; telescope converts frontier costs into weighted occupancy counts for both variance and worst-case bounds; and sum_Fsize supplies the mean subtracted in the variance calculation. These uses go beyond importing definitions or appending a redundant mean statement. Nevertheless, the reused counting identities and cost accounting formalize known mathematics and are replaceable by direct derivations. They merit useful infrastructure impact, not discovery credit or a higher band."
+          }
+        ],
+        "reason": "Award one band for demonstrated mathematical infrastructure reuse. The downstream pair-counting second moment and attainable worst-case analysis add distinct mathematical content beyond the earlier mean accounting, so the evidence does not establish artificial splitting or duplication of the earlier result. The appended mean component alone earns no additional credit, and there is no demonstrated circular attribution. The allocation pays 40 points from the existing 120-point reserve; the remaining 80 points return to the downstream contributor. The existing 480-point upfront payout and fixed 600-point total budget remain unchanged, with no recursive propagation. The evidence does not justify spending additional bands."
+      },
       "dependencies": [
         "pr-259-b5ade994405b-4b37dc52b101"
       ],
       "report": "reports/pr-302-4b1f91aac7e0-147fd48254db.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47816567123",
-      "updatedAt": "2026-12-07T13:35:48.653Z",
+      "updatedAt": "2026-12-07T13:35:55.736Z",
       "commentId": 7481465070,
       "needsResume": true
     },
