@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-279-289597ac394b-788d3bcf8d69",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-248-9b7ecc553cef-d8b190e7e390",
+            "points": "80",
+            "reason": "Substantive reuse is demonstrated in both the global exclusion proof and the final comparison. The downstream proof uses ckE to bound admissible radices and establish the chain-area floor 243, wxB and mxE to bound WOTS word counts across gas-compatible digit targets, and fCS/fIS to certify lower tree-count bounds under the plain occupancy predicate. These are concrete inputs to excluding every cheaper deadline-feasible tuple, not merely citations or imported definitions. It also uses the two attained mean-budget minima from WalletGas.result to establish the exact gaps 5,760 and 18,273. Replacing this package would require rebuilding certified parameter bounds and comparison minima, supporting band2 rather than routine-infrastructure credit. This is one combined award, with no separate discovery credit for known counting mathematics or machinery inherited from earlier work."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the downstream result's existing 120-point reserve. The evidence supports meaningful technical reuse beyond a replaceable cost-model import, but not unusually strong impact warranting band3: the downstream contribution independently develops its deadline probability model, matrix certificates and exhaustive search. The earlier mean-budget optimization and the later deadline optimization have materially different feasible sets, so their relationship is not merely artificial splitting or duplication. No circular attribution is demonstrated. Inherited machinery is not counted as a separate contribution, and no recursive allocation is made. The remaining 40 reserve points return to the downstream contributor; the 480-point upfront payout and fixed 600-point total budget remain unchanged."
+      },
       "dependencies": [
         "pr-248-9b7ecc553cef-d8b190e7e390"
       ],
       "report": "reports/pr-279-289597ac394b-788d3bcf8d69.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47758673679",
-      "updatedAt": "2026-12-07T07:18:19.675Z",
+      "updatedAt": "2026-12-07T07:18:25.360Z",
       "commentId": 7473073319,
       "needsResume": true
     },
