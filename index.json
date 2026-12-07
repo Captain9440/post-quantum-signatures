@@ -1,69 +1,6 @@
 {
   "entries": [
     {
-      "id": "pr-271-5d81c6f31440-a2c65a23e4df",
-      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 271,
-      "head": "5d81c6f314406ea3331989ce62f77001d260a734",
-      "wallet": "0x7B371931364c7edaC095941151184b7e6993C150",
-      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
-      "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact total and mean one-swap count over every constant-sum WOTS+C layer: the total factors as v(v-1) times a two-coordinate layer count",
-      "status": "credited",
-      "points": "480",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "780",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "780",
-        "problem": "post-quantum-signatures",
-        "returned_points": "0",
-        "total_award_budgets": "65100",
-        "total_awarded": "64200",
-        "total_impact_points": "2371",
-        "total_initial_points": "61829",
-        "total_note_points": "14100",
-        "total_reserved_points": "900",
-        "total_returned_points": "6929",
-        "transferable": false
-      },
-      "awardBudget": "600",
-      "initialPaid": "480",
-      "impactReserve": "120",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-271-5d81c6f31440-a2c65a23e4df",
-        "status": "provisional",
-        "budget": 120,
-        "band_points": 40,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-97-60c847219388-0d8d1ce6286c",
-            "points": "40",
-            "reason": "Useful but readily replaceable specification infrastructure is genuinely reused: GenWord supplies the word space, IsGenCodeword defines the layer and is unfolded in the coordinate-reindexing argument, and genSwapPairs is unfolded in the double-counting proof. These elementary definitions support a modest infrastructure award, not discovery credit. The concrete 827-minimum theorem contributes nothing mathematically: it is placed in the discarded second component of an And.left projection. That artificial occurrence earns no additional credit."
-          }
-        ],
-        "reason": "Award one band, paying 40 points from the existing 120-point reserve. The downstream double count and coordinate-symmetry argument do not substantively depend on the earlier minimum theorem, so bands 2 and 3 are unsupported. The genuinely reused definitions justify band 1 independently of the artificial theorem occurrence. Return the remaining 80 reserve points to the downstream contributor; the existing 480-point upfront payout remains unchanged. No additional points or recursive propagation are authorized."
-      },
-      "dependencies": [
-        "pr-97-60c847219388-0d8d1ce6286c"
-      ],
-      "report": "reports/pr-271-5d81c6f31440-a2c65a23e4df.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47777754094",
-      "updatedAt": "2026-12-07T08:49:24.615Z",
-      "commentId": 7475849752,
-      "needsResume": true
-    },
-    {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,
@@ -129,9 +66,72 @@
         "pr-262-3c70581ee396-87414aa61ccf"
       ],
       "report": "reports/pr-267-15f1108d97d1-bbff993df4d1.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47777633413",
-      "updatedAt": "2026-12-07T08:32:27.051Z",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47777754094",
+      "updatedAt": "2026-12-07T08:49:43.634Z",
       "commentId": 7471310844,
+      "needsResume": true
+    },
+    {
+      "id": "pr-271-5d81c6f31440-a2c65a23e4df",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 271,
+      "head": "5d81c6f314406ea3331989ce62f77001d260a734",
+      "wallet": "0x7B371931364c7edaC095941151184b7e6993C150",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact total and mean one-swap count over every constant-sum WOTS+C layer: the total factors as v(v-1) times a two-coordinate layer count",
+      "status": "credited",
+      "points": "480",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "780",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "780",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "65100",
+        "total_awarded": "64200",
+        "total_impact_points": "2371",
+        "total_initial_points": "61829",
+        "total_note_points": "14100",
+        "total_reserved_points": "900",
+        "total_returned_points": "6929",
+        "transferable": false
+      },
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-271-5d81c6f31440-a2c65a23e4df",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-97-60c847219388-0d8d1ce6286c",
+            "points": "40",
+            "reason": "Useful but readily replaceable specification infrastructure is genuinely reused: GenWord supplies the word space, IsGenCodeword defines the layer and is unfolded in the coordinate-reindexing argument, and genSwapPairs is unfolded in the double-counting proof. These elementary definitions support a modest infrastructure award, not discovery credit. The concrete 827-minimum theorem contributes nothing mathematically: it is placed in the discarded second component of an And.left projection. That artificial occurrence earns no additional credit."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the existing 120-point reserve. The downstream double count and coordinate-symmetry argument do not substantively depend on the earlier minimum theorem, so bands 2 and 3 are unsupported. The genuinely reused definitions justify band 1 independently of the artificial theorem occurrence. Return the remaining 80 reserve points to the downstream contributor; the existing 480-point upfront payout remains unchanged. No additional points or recursive propagation are authorized."
+      },
+      "dependencies": [
+        "pr-97-60c847219388-0d8d1ce6286c"
+      ],
+      "report": "reports/pr-271-5d81c6f31440-a2c65a23e4df.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47777754094",
+      "updatedAt": "2026-12-07T08:49:24.615Z",
+      "commentId": 7475849752,
       "needsResume": true
     },
     {
