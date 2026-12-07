@@ -20,14 +20,36 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-278-1833746a85e0-9d040a1e307e",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-263-45476a1530f1-eba8e2009089",
+            "points": "80",
+            "reason": "The downstream proof applies GasFloor.result to every feasible parameter tuple to supply the entire lower-bound half of IsLeast at 174111 and 184724. It also uses c114, N1015 and N913 in the minimisers' chooser certificates. Replacing this contribution requires recovering the tight all-radix exclusion argument, not routine arithmetic or a weaker bound. Although attainment was planned as a companion submission, it adds genuine chooser, word-count, risk and cost verification rather than merely repackaging the lower bound. This supports substantive reuse, but not unusually strong impact or renewed discovery credit for the previously computed minima."
+          },
+          {
+            "band": 1,
+            "id": "pr-188-e3fff8d71526-324c24aa719f",
+            "points": "40",
+            "reason": "Beyond supplying model definitions, this artifact provides attw and wex for the exact radix-4 attempt counts and nonzero word counts, chD, accD, cmono and costLB for the chooser argument, and o16 plus the certified cost 323303 used for the second minimiser. These are concrete mathematical inputs to attainment, separate from the tight lower bound credited above. Their role here is useful, replaceable counting and certification infrastructure; the inherited model and packing methods receive no discovery credit."
+          }
+        ],
+        "reason": "Allocate three bands total: 80 points to the tight lower-bound artifact and 40 points to the directly reused counting and chooser infrastructure, entirely from the existing 120-point reserve. The awards distinguish the global exclusion argument from direct attainment support, without separately rewarding inherited dependencies or duplicated security proofs. The evidence shows no circular attribution; planned separation of lower bounds and attainment does not alone invalidate their distinct mathematical content. Identity arrangements play no role. The upfront 480-point payout and fixed 600-point total remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-263-45476a1530f1-eba8e2009089",
         "pr-188-e3fff8d71526-324c24aa719f"
       ],
       "report": "reports/pr-278-1833746a85e0-9d040a1e307e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47757745573",
-      "updatedAt": "2026-12-07T06:46:34.427Z",
+      "updatedAt": "2026-12-07T06:46:40.978Z",
       "commentId": 7472940489,
       "needsResume": true
     },
