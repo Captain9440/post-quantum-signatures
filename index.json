@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Minimum verification gas at a 99% signing deadline for uniform WOTS+C/FORS+C",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-279-289597ac394b-788d3bcf8d69.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47758673679",
-      "updatedAt": "2026-12-07T07:14:05.502Z",
+      "updatedAt": "2026-12-07T07:14:11.056Z",
       "commentId": 7473073319,
       "needsResume": true
     },
