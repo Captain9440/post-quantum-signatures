@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact total and mean one-swap count over every constant-sum WOTS+C layer: the total factors as v(v-1) times a two-coordinate layer count",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-97-60c847219388-0d8d1ce6286c"
       ],
       "report": "reports/pr-271-5d81c6f31440-a2c65a23e4df.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47777754094",
-      "updatedAt": "2026-12-07T08:45:58.381Z",
+      "updatedAt": "2026-12-07T08:46:04.181Z",
       "commentId": 7475849752,
       "needsResume": true
     },
