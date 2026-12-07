@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "PORS+FP byte-hash cuts at every WOTS+C radix: at 2^20 queries B <= 3,223 needs H >= 351 and B <= 3,127 needs H >= 381; at 2^16 B <= 2,800 needs H >= 351",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-188-e3fff8d71526-324c24aa719f",
+        "pr-260-4d20a7d4599b-60508f3cc324"
+      ],
       "report": "reports/pr-262-3c70581ee396-87414aa61ccf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47732241898",
-      "updatedAt": "2026-12-07T02:16:27.734Z",
+      "updatedAt": "2026-12-07T02:16:34.192Z",
       "commentId": 7469344016,
       "needsResume": true
     },
