@@ -20,14 +20,36 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-262-3c70581ee396-87414aa61ccf",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-188-e3fff8d71526-324c24aa719f",
+            "points": "66",
+            "reason": "Substantive reuse beyond importing the model: the downstream proof applies Oct.octG to certify three new Octopus count bounds, reuses the existing (8,16) count bound, and combines costLB, cmono and chooser unfolding in jcS/jfS to establish chooser-offset bounds used in the joint cuts. Replacing this specialized counting and chooser machinery would require substantial mathematical reconstruction. Credit is for this demonstrated use, not the decorative reference to witnesses or discovery of the underlying known packing technique."
+          },
+          {
+            "band": 1,
+            "id": "pr-260-4d20a7d4599b-60508f3cc324",
+            "points": "33",
+            "reason": "Useful but replaceable known infrastructure: core uses the radix lower bound and parameterized stars-and-bars test to derive the downstream deficit exclusions, while xfS uses wxB, att_ge and sle for exact word-count exclusions. These are concrete proof steps, but the downstream does not materially exploit the artifact's distinctive exact attained deficit tables. The reused counting principles and radix machinery have documented predecessors, warranting modest infrastructure impact rather than discovery credit."
+          }
+        ],
+        "reason": "The two awards cover distinct mathematical roles: Octopus/chooser certification and constant-sum layer exclusion. Neither imports nor explicit dependency-recording wrappers earn credit by themselves. The evidence supports genuine modular reuse, not merely artificial splitting, circular attribution or duplicate awards for the same work. Three bands allocate 99 points from the existing 100-point reserve; the remaining 1 point returns to the downstream contributor. The 400-point upfront payout and fixed 500-point total remain unchanged, with no recursive propagation. Identity and account arrangements play no role."
+      },
       "dependencies": [
         "pr-188-e3fff8d71526-324c24aa719f",
         "pr-260-4d20a7d4599b-60508f3cc324"
       ],
       "report": "reports/pr-262-3c70581ee396-87414aa61ccf.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47732241898",
-      "updatedAt": "2026-12-07T02:29:44.960Z",
+      "updatedAt": "2026-12-07T02:29:52.625Z",
       "commentId": 7469344016,
       "needsResume": true
     },
