@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact PORS+FP gas minimum under the study estimator at every WOTS+C radix: 174,111 at 2^16 and 184,724 at 2^20 queries, attained, kernel-checked",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-278-1833746a85e0-9d040a1e307e.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47757745573",
-      "updatedAt": "2026-12-07T06:36:50.908Z",
+      "updatedAt": "2026-12-07T06:36:57.257Z",
       "commentId": 7472940489,
       "needsResume": true
     },
