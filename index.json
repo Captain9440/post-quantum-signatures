@@ -1,69 +1,6 @@
 {
   "entries": [
     {
-      "id": "pr-279-289597ac394b-788d3bcf8d69",
-      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
-      "chainId": 61999,
-      "repository": "MuncleUscles/post-quantum-signatures",
-      "pr": 279,
-      "head": "289597ac394b764b2de981b97faf226a188af02f",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
-      "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Minimum verification gas at a 99% signing deadline for uniform WOTS+C/FORS+C",
-      "status": "credited",
-      "points": "480",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1260",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "1260",
-        "problem": "post-quantum-signatures",
-        "returned_points": "0",
-        "total_award_budgets": "62900",
-        "total_awarded": "62000",
-        "total_impact_points": "2291",
-        "total_initial_points": "59709",
-        "total_note_points": "13800",
-        "total_reserved_points": "900",
-        "total_returned_points": "6629",
-        "transferable": false
-      },
-      "awardBudget": "600",
-      "initialPaid": "480",
-      "impactReserve": "120",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-279-289597ac394b-788d3bcf8d69",
-        "status": "provisional",
-        "budget": 120,
-        "band_points": 40,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-248-9b7ecc553cef-d8b190e7e390",
-            "points": "80",
-            "reason": "Substantive reuse is demonstrated in both the global exclusion proof and the final comparison. The downstream proof uses ckE to bound admissible radices and establish the chain-area floor 243, wxB and mxE to bound WOTS word counts across gas-compatible digit targets, and fCS/fIS to certify lower tree-count bounds under the plain occupancy predicate. These are concrete inputs to excluding every cheaper deadline-feasible tuple, not merely citations or imported definitions. It also uses the two attained mean-budget minima from WalletGas.result to establish the exact gaps 5,760 and 18,273. Replacing this package would require rebuilding certified parameter bounds and comparison minima, supporting band2 rather than routine-infrastructure credit. This is one combined award, with no separate discovery credit for known counting mathematics or machinery inherited from earlier work."
-          }
-        ],
-        "reason": "Award two bands, totaling 80 points from the downstream result's existing 120-point reserve. The evidence supports meaningful technical reuse beyond a replaceable cost-model import, but not unusually strong impact warranting band3: the downstream contribution independently develops its deadline probability model, matrix certificates and exhaustive search. The earlier mean-budget optimization and the later deadline optimization have materially different feasible sets, so their relationship is not merely artificial splitting or duplication. No circular attribution is demonstrated. Inherited machinery is not counted as a separate contribution, and no recursive allocation is made. The remaining 40 reserve points return to the downstream contributor; the 480-point upfront payout and fixed 600-point total budget remain unchanged."
-      },
-      "dependencies": [
-        "pr-248-9b7ecc553cef-d8b190e7e390"
-      ],
-      "report": "reports/pr-279-289597ac394b-788d3bcf8d69.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47758673679",
-      "updatedAt": "2026-12-07T07:18:42.960Z",
-      "commentId": 7473073319,
-      "needsResume": true
-    },
-    {
       "id": "pr-267-15f1108d97d1-bbff993df4d1",
       "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
       "chainId": 61999,
@@ -129,9 +66,72 @@
         "pr-262-3c70581ee396-87414aa61ccf"
       ],
       "report": "reports/pr-267-15f1108d97d1-bbff993df4d1.json",
-      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47757790919",
-      "updatedAt": "2026-12-07T07:03:53.547Z",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47758673679",
+      "updatedAt": "2026-12-07T07:19:00.689Z",
       "commentId": 7471310844,
+      "needsResume": true
+    },
+    {
+      "id": "pr-279-289597ac394b-788d3bcf8d69",
+      "contract": "0xEC885d69e74De9509938aAa732d1675161299E58",
+      "chainId": 61999,
+      "repository": "MuncleUscles/post-quantum-signatures",
+      "pr": 279,
+      "head": "289597ac394b764b2de981b97faf226a188af02f",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "735cd5c67fbc660ca8dab7589222d409c8bc805662612eff10a0ab96309e6ed6",
+      "protocolCommit": "5c34c5d6d50e8e4da0932cbbf3d692315ea662f7",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Minimum verification gas at a 99% signing deadline for uniform WOTS+C/FORS+C",
+      "status": "credited",
+      "points": "480",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1260",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1260",
+        "problem": "post-quantum-signatures",
+        "returned_points": "0",
+        "total_award_budgets": "62900",
+        "total_awarded": "62000",
+        "total_impact_points": "2291",
+        "total_initial_points": "59709",
+        "total_note_points": "13800",
+        "total_reserved_points": "900",
+        "total_returned_points": "6629",
+        "transferable": false
+      },
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-279-289597ac394b-788d3bcf8d69",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-248-9b7ecc553cef-d8b190e7e390",
+            "points": "80",
+            "reason": "Substantive reuse is demonstrated in both the global exclusion proof and the final comparison. The downstream proof uses ckE to bound admissible radices and establish the chain-area floor 243, wxB and mxE to bound WOTS word counts across gas-compatible digit targets, and fCS/fIS to certify lower tree-count bounds under the plain occupancy predicate. These are concrete inputs to excluding every cheaper deadline-feasible tuple, not merely citations or imported definitions. It also uses the two attained mean-budget minima from WalletGas.result to establish the exact gaps 5,760 and 18,273. Replacing this package would require rebuilding certified parameter bounds and comparison minima, supporting band2 rather than routine-infrastructure credit. This is one combined award, with no separate discovery credit for known counting mathematics or machinery inherited from earlier work."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the downstream result's existing 120-point reserve. The evidence supports meaningful technical reuse beyond a replaceable cost-model import, but not unusually strong impact warranting band3: the downstream contribution independently develops its deadline probability model, matrix certificates and exhaustive search. The earlier mean-budget optimization and the later deadline optimization have materially different feasible sets, so their relationship is not merely artificial splitting or duplication. No circular attribution is demonstrated. Inherited machinery is not counted as a separate contribution, and no recursive allocation is made. The remaining 40 reserve points return to the downstream contributor; the 480-point upfront payout and fixed 600-point total budget remain unchanged."
+      },
+      "dependencies": [
+        "pr-248-9b7ecc553cef-d8b190e7e390"
+      ],
+      "report": "reports/pr-279-289597ac394b-788d3bcf8d69.json",
+      "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47758673679",
+      "updatedAt": "2026-12-07T07:18:42.960Z",
+      "commentId": 7473073319,
       "needsResume": true
     },
     {
