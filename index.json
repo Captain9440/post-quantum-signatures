@@ -13,13 +13,17 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact PORS+FP capped byte minima at 2^20 queries: 3,224 B with at most 350 verifier hashes and 3,128 B with at most 380, plus all six rung verdicts",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-134-ce9a6d1de2a9-45c3ef4c8966",
+        "pr-188-e3fff8d71526-324c24aa719f",
+        "pr-262-3c70581ee396-87414aa61ccf"
+      ],
       "report": "reports/pr-267-15f1108d97d1-bbff993df4d1.json",
       "run": "https://github.com/MuncleUscles/post-quantum-signatures/actions/runs/47746115942",
-      "updatedAt": "2026-12-07T05:12:04.787Z",
+      "updatedAt": "2026-12-07T05:12:10.002Z",
       "commentId": 7471310844,
       "needsResume": true
     },
